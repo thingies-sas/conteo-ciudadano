@@ -1,0 +1,205 @@
+.resultados {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.resultados__hero {
+  background-size: cover;
+  background-position: center 40%;
+  background-repeat: no-repeat;
+  min-height: 200px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.resultados__hero-overlay {
+  width: 100%;
+  padding: 2.5rem 1.25rem 2rem;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.75) 0%,
+    rgba(0, 0, 0, 0.35) 60%,
+    transparent 100%
+  );
+  text-align: center;
+}
+
+.resultados__titulo {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  margin-bottom: 0.35rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.resultados__subtitulo {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.resultados__contenido {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.resultados__card {
+  width: 100%;
+  background-color: var(--color-superficie);
+  border-radius: var(--radio-borde);
+  border: 1px solid var(--color-borde);
+  box-shadow: var(--sombra-card);
+  padding: 1.5rem;
+}
+
+.resultados__card--tabla {
+  padding: 0;
+  overflow: hidden;
+}
+
+.resultados__label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-texto-suave);
+  margin-bottom: 0.5rem;
+}
+
+/* Header tabla */
+.resultados__tabla-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.resultados__tabla-titulo {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-texto);
+  margin-bottom: 0.15rem;
+}
+
+.resultados__tabla-fecha {
+  font-size: 0.8rem;
+  color: var(--color-texto-suave);
+}
+
+/* Lista candidatos */
+.resultados__lista {
+  display: flex;
+  flex-direction: column;
+}
+
+.resultados__candidato {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.5rem;
+  border-bottom: 1px solid var(--color-borde);
+  transition: background-color 0.15s;
+}
+
+.resultados__candidato:last-child {
+  border-bottom: none;
+}
+
+.resultados__candidato:hover {
+  background-color: var(--color-input-fondo);
+}
+
+.resultados__candidato--blanco {
+  background-color: var(--color-input-fondo);
+}
+
+.resultados__candidato-pos {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-primario);
+  background-color: var(--color-focus);
+  border-radius: 50%;
+}
+
+.resultados__candidato-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.resultados__candidato-nombre {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-texto);
+  line-height: 1.3;
+}
+
+.resultados__candidato-vice {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-texto-suave);
+  margin-top: 0.1rem;
+}
+
+.resultados__candidato-vice::before {
+  content: "Vice: ";
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  opacity: 0.6;
+}
+
+.resultados__candidato-partido {
+  font-size: 0.7rem;
+  color: var(--color-primario);
+  margin-top: 0.15rem;
+  font-weight: 500;
+}
+
+.resultados__candidato-votos {
+  flex-shrink: 0;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.resultados__votos-numero {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-texto);
+  line-height: 1;
+}
+
+.resultados__votos-label {
+  font-size: 0.65rem;
+  color: var(--color-texto-suave);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-top: 0.15rem;
+}
+
+/* Total */
+.resultados__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border-top: 2px solid var(--color-borde);
+  font-size: 0.9rem;
+  color: var(--color-texto-suave);
+}
+
+.resultados__total strong {
+  font-size: 1.15rem;
+  color: var(--color-texto);
+}

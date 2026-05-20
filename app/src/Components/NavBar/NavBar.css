@@ -1,0 +1,146 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: var(--color-superficie);
+  border-bottom: 1px solid var(--color-borde);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.navbar__contenedor {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar__logo {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-texto);
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.navbar__logo:hover {
+  text-decoration: none;
+  color: var(--color-primario);
+}
+
+/* Hamburguesa */
+.navbar__hamburguesa {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 36px;
+  height: 36px;
+  min-height: 36px;
+  padding: 6px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.navbar__hamburguesa span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-texto);
+  border-radius: 2px;
+  transition: transform 0.25s, opacity 0.25s;
+}
+
+.navbar__hamburguesa--abierto span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.navbar__hamburguesa--abierto span:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar__hamburguesa--abierto span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.navbar__hamburguesa:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* Menu movil */
+.navbar__menu {
+  display: none;
+  position: absolute;
+  top: 56px;
+  left: 0;
+  right: 0;
+  background-color: var(--color-superficie);
+  border-bottom: 1px solid var(--color-borde);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  flex-direction: column;
+  padding: 0.5rem 0;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.navbar__menu--abierto {
+  display: flex;
+}
+
+.navbar__enlace {
+  display: block;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-texto-suave);
+  text-decoration: none;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.navbar__enlace:hover {
+  background-color: var(--color-input-fondo);
+  color: var(--color-texto);
+  text-decoration: none;
+}
+
+.navbar__enlace.active {
+  color: var(--color-primario);
+  font-weight: 600;
+}
+
+.navbar__tema {
+  padding: 0.5rem 1.25rem 0.75rem;
+}
+
+/* Desktop */
+@media (min-width: 640px) {
+  .navbar__hamburguesa {
+    display: none;
+  }
+
+  .navbar__menu {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.25rem;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .navbar__enlace {
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radio-input);
+  }
+
+  .navbar__tema {
+    padding: 0;
+    margin-left: 0.5rem;
+  }
+}

@@ -1,14 +1,17 @@
+import { Routes, Route } from "react-router-dom";
 import "./App.css";
-import { BotonTema, Seleccion } from "./Components";
+import { Landing, NavBar, Resultados, Seleccion } from "./Components";
 
 function App() {
   return (
     <div className="app">
-      <header className="app__header">
-        <BotonTema />
-      </header>
+      <NavBar />
       <main>
-        <Seleccion />
+        <Routes>
+          <Route path="/" element={<Landing />} />
+          <Route path="/login" element={<Seleccion />} />
+          <Route path="/resultados" element={<Resultados />} />
+        </Routes>
       </main>
     </div>
   );
