@@ -1,0 +1,19 @@
+.boton-tema {
+  width: auto;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background: var(--color-superficie);
+  color: var(--color-texto-suave);
+  border: 1.5px solid var(--color-borde);
+  box-shadow: none;
+  min-height: 36px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.boton-tema:hover:not(:disabled) {
+  background: var(--color-input-fondo);
+  color: var(--color-texto);
+  transform: none;
+  box-shadow: none;
+}
